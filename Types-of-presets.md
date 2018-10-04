@@ -13,8 +13,8 @@ Create file config.xml in program directory.
 ### Settings
 
 * [DisableUserPresets](https://github.com/demderk/directterminal/wiki/Types-of-settings#disableuserpreset)
-* [COMPort](https://github.com/demderk/directterminal/wiki/Types-of-settings#comport)
-* [BaudRate](https://github.com/demderk/directterminal/wiki/Types-of-settings#baudrate)
+* [COMPort](https://github.com/demderk/directterminal/wiki/Types-of-settings#comport) (is necessary)
+* [BaudRate](https://github.com/demderk/directterminal/wiki/Types-of-settings#baudrate) (is necessary)
 * [Parity](https://github.com/demderk/directterminal/wiki/Types-of-settings#parity)
 * [DataBits](https://github.com/demderk/directterminal/wiki/Types-of-settings#databits)
 * [StopBits](https://github.com/demderk/directterminal/wiki/Types-of-settings#stopbits)
@@ -27,11 +27,7 @@ Create file config.xml in program directory.
 <config>  
 <DisableUserPreset>false</DisableUserPreset>
 <COMPort>COM5</COMPort>  
-<BaudRate>9600</BaudRate>  
-<Parity>None</Parity>   
-<DataBits>8</DataBits>  
-<StopBits>One</StopBits>  
-<LineEnding>NL</LineEnding>  
+<BaudRate>9600</BaudRate>
 </config>
 ```
 
@@ -48,8 +44,8 @@ Words before "config_" is used as name of config.
 
 ###  Settings
 
-* [COMPort](https://github.com/demderk/directterminal/wiki/Types-of-settings#comport)
-* [BaudRate](https://github.com/demderk/directterminal/wiki/Types-of-settings#baudrate)
+* [COMPort](https://github.com/demderk/directterminal/wiki/Types-of-settings#comport) (is necessary)
+* [BaudRate](https://github.com/demderk/directterminal/wiki/Types-of-settings#baudrate) (is necessary)
 * [Parity](https://github.com/demderk/directterminal/wiki/Types-of-settings#parity)
 * [DataBits](https://github.com/demderk/directterminal/wiki/Types-of-settings#databits)
 * [StopBits](https://github.com/demderk/directterminal/wiki/Types-of-settings#stopbits)
@@ -62,9 +58,6 @@ Words before "config_" is used as name of config.
 <config>  
 <COMPort>COM5</COMPort>  
 <BaudRate>9600</BaudRate>  
-<Parity>None</Parity>   
-<DataBits>8</DataBits>  
-<StopBits>One</StopBits>  
 <LineEnding>NL</LineEnding>  
 </config>
 ```
