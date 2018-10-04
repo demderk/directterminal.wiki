@@ -20,6 +20,21 @@ Create file config.xml in program directory.
 * [StopBits](https://github.com/demderk/directterminal/wiki/Types-of-settings#stopbits)
 * [LineEnding](https://github.com/demderk/directterminal/wiki/Types-of-settings#lineending)
 
+### Example
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>  
+<config>  
+<DisableUserPreset>false</DisableUserPreset>
+<COMPort>COM5</COMPort>  
+<BaudRate>9600</BaudRate>  
+<Parity>None</Parity>   
+<DataBits>8</DataBits>  
+<StopBits>One</StopBits>  
+<LineEnding>NL</LineEnding>  
+</config>
+```
+
 ## Additional presets
 
 ### About
@@ -39,3 +54,17 @@ Words before "config_" is used as name of config.
 * [DataBits](https://github.com/demderk/directterminal/wiki/Types-of-settings#databits)
 * [StopBits](https://github.com/demderk/directterminal/wiki/Types-of-settings#stopbits)
 * [LineEnding](https://github.com/demderk/directterminal/wiki/Types-of-settings#lineending)
+
+### Example
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>  
+<config>  
+<COMPort>COM5</COMPort>  
+<BaudRate>9600</BaudRate>  
+<Parity>None</Parity>   
+<DataBits>8</DataBits>  
+<StopBits>One</StopBits>  
+<LineEnding>NL</LineEnding>  
+</config>
+```
