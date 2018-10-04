@@ -13,7 +13,7 @@
 * Function : COM port name.
 * Additional attributes :
 
-  * **Question:**
+  * **Question**
   * Function : When starting, asks the name of the settings
   * Data type : boolean
 
