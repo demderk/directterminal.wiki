@@ -14,6 +14,7 @@
 * Additional attributes :
 
   * Question: When starting, asks the name of the settings
+  * Data type : boolean
 
 ### BaudRate
 
