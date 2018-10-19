@@ -1,4 +1,4 @@
-## Welcome to the direct terminal wiki
+## Welcome directterminal wiki
 
 ### How to
 * [How to setup preset](https://github.com/demderk/directterminal/wiki/Types-of-presets#default-preset)
